@@ -1,0 +1,4 @@
+grid_size: 4
+zombie_initial_position: (3,1)
+creature_positions: (0, 1)(1, 2) (1, 1) (3,3)
+zombie_move_sequence: RDRU
