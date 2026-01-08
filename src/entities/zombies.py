@@ -2,6 +2,7 @@ from src.entities.creatures import Creature
 
 
 class Zombie(Creature):
+    # inherited by creature class. A counter function added for tracking zombie numbers. 
     count = 0
 
     def __init__(self, x: int, y: int, is_infected=False):
@@ -15,10 +16,7 @@ class Zombie(Creature):
 
     @classmethod
     def move(self, nx, ny):
-        # Simple movement logic for demonstration
+        # updates the position.
         self.x = nx
         self.y = ny
 
-    def added_zombie_in_same_position(self):
-        """Adds a single item to the end of the list."""
-        self.count = self.count + 1

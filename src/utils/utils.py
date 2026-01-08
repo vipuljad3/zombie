@@ -1,4 +1,5 @@
 def parse_user_input(file_path:str):
+    ## Reads a text file with : as seperator and returns a dict.
     file_dict = {}
     with open(file_path, 'r') as f:
         for line in f:
